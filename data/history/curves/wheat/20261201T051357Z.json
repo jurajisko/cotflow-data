@@ -1,0 +1,48 @@
+{
+  "contract": "wheat",
+  "name": "Wheat",
+  "date": "2026-12-01",
+  "curve_months": [
+    {
+      "expiry": "2026-12",
+      "price": 560.5
+    },
+    {
+      "expiry": "2027-03",
+      "price": 597.5
+    },
+    {
+      "expiry": "2027-05",
+      "price": 598.25
+    },
+    {
+      "expiry": "2027-07",
+      "price": 614.75
+    },
+    {
+      "expiry": "2027-09",
+      "price": 621.25
+    },
+    {
+      "expiry": "2027-12",
+      "price": 640.75
+    },
+    {
+      "expiry": "2028-03",
+      "price": 658.0
+    },
+    {
+      "expiry": "2028-05",
+      "price": 665.75
+    }
+  ],
+  "m1_price": 560.5,
+  "m2_price": 597.5,
+  "m3_price": 598.25,
+  "m6_price": 640.75,
+  "spread_m1m3": 6.7351,
+  "spread_m1m6": 14.3176,
+  "curve_slope_proxy": 0.9809,
+  "signal": "CONTANGO",
+  "source": "yfinance futures"
+}
