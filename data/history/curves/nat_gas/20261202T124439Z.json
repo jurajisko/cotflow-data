@@ -1,0 +1,44 @@
+{
+  "contract": "nat_gas",
+  "name": "Natural Gas",
+  "date": "2026-12-02",
+  "curve_months": [
+    {
+      "expiry": "2027-01",
+      "price": 3.4730000495910645
+    },
+    {
+      "expiry": "2027-02",
+      "price": 3.0920000076293945
+    },
+    {
+      "expiry": "2027-03",
+      "price": 2.382999897003174
+    },
+    {
+      "expiry": "2027-04",
+      "price": 2.3570001125335693
+    },
+    {
+      "expiry": "2027-05",
+      "price": 2.427999973297119
+    },
+    {
+      "expiry": "2027-06",
+      "price": 2.6029999256134033
+    },
+    {
+      "expiry": "2027-07",
+      "price": 2.8480000495910645
+    }
+  ],
+  "m1_price": 3.4730000495910645,
+  "m2_price": 3.0920000076293945,
+  "m3_price": 2.382999897003174,
+  "m6_price": 2.6029999256134033,
+  "spread_m1m3": -31.385,
+  "spread_m1m6": -25.0504,
+  "curve_slope_proxy": -0.5147,
+  "signal": "BACKWARDATION",
+  "source": "yfinance futures"
+}
