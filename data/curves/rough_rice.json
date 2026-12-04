@@ -5,15 +5,15 @@
   "curve_months": [
     {
       "expiry": "2027-01",
-      "price": 18.649999618530273
+      "price": 18.834999084472656
     },
     {
       "expiry": "2027-03",
-      "price": 19.100000381469727
+      "price": 19.2549991607666
     },
     {
       "expiry": "2027-05",
-      "price": 19.389999389648438
+      "price": 19.5
     },
     {
       "expiry": "2027-07",
@@ -21,16 +21,16 @@
     },
     {
       "expiry": "2027-09",
-      "price": 16.420000076293945
+      "price": 16.440000534057617
     }
   ],
-  "m1_price": 18.649999618530273,
-  "m2_price": 19.100000381469727,
-  "m3_price": 19.389999389648438,
+  "m1_price": 18.834999084472656,
+  "m2_price": 19.2549991607666,
+  "m3_price": 19.5,
   "m6_price": null,
-  "spread_m1m3": 3.9678,
+  "spread_m1m3": 3.5307,
   "spread_m1m6": null,
-  "curve_slope_proxy": -0.5448,
+  "curve_slope_proxy": -0.5918,
   "signal": "CONTANGO",
   "source": "yfinance futures"
 }
