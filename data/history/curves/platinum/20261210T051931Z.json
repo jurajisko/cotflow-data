@@ -1,0 +1,48 @@
+{
+  "contract": "platinum",
+  "name": "Platinum",
+  "date": "2026-12-10",
+  "curve_months": [
+    {
+      "expiry": "2027-01",
+      "price": 1350.0
+    },
+    {
+      "expiry": "2027-04",
+      "price": 1371.5999755859375
+    },
+    {
+      "expiry": "2027-07",
+      "price": 1386.0999755859375
+    },
+    {
+      "expiry": "2027-10",
+      "price": 1397.0
+    },
+    {
+      "expiry": "2028-01",
+      "price": 1406.199951171875
+    },
+    {
+      "expiry": "2028-04",
+      "price": 1414.5
+    },
+    {
+      "expiry": "2028-07",
+      "price": 1423.4000244140625
+    },
+    {
+      "expiry": "2028-10",
+      "price": 1432.199951171875
+    }
+  ],
+  "m1_price": 1350.0,
+  "m2_price": 1371.5999755859375,
+  "m3_price": 1386.0999755859375,
+  "m6_price": 1414.5,
+  "spread_m1m3": 2.6741,
+  "spread_m1m6": 4.7778,
+  "curve_slope_proxy": 0.9846,
+  "signal": "CONTANGO",
+  "source": "yfinance futures"
+}
