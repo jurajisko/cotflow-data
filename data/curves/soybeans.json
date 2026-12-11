@@ -1,48 +1,48 @@
 {
   "contract": "soybeans",
   "name": "Soybeans",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "curve_months": [
     {
       "expiry": "2027-01",
-      "price": 1275.5
+      "price": 1263.75
     },
     {
       "expiry": "2027-03",
-      "price": 1272.5
+      "price": 1260.0
     },
     {
       "expiry": "2027-05",
-      "price": 1275.0
+      "price": 1262.75
     },
     {
       "expiry": "2027-07",
-      "price": 1275.75
+      "price": 1263.75
     },
     {
       "expiry": "2027-08",
-      "price": 1252.5
+      "price": 1241.0
     },
     {
       "expiry": "2027-09",
-      "price": 1212.0
+      "price": 1202.0
     },
     {
       "expiry": "2027-11",
-      "price": 1204.5
+      "price": 1196.0
     },
     {
       "expiry": "2028-01",
-      "price": 1215.0
+      "price": 1210.75
     }
   ],
-  "m1_price": 1275.5,
-  "m2_price": 1272.5,
-  "m3_price": 1275.0,
-  "m6_price": 1212.0,
-  "spread_m1m3": -0.0392,
-  "spread_m1m6": -4.9784,
-  "curve_slope_proxy": -0.8901,
+  "m1_price": 1263.75,
+  "m2_price": 1260.0,
+  "m3_price": 1262.75,
+  "m6_price": 1202.0,
+  "spread_m1m3": -0.0791,
+  "spread_m1m6": -4.8863,
+  "curve_slope_proxy": -0.8757,
   "signal": "BACKWARDATION",
   "source": "yfinance futures"
 }
