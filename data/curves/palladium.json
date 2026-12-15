@@ -1,44 +1,44 @@
 {
   "contract": "palladium",
   "name": "Palladium",
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "curve_months": [
     {
       "expiry": "2026-12",
-      "price": 898.7999877929688
+      "price": 870.2999877929688
     },
     {
       "expiry": "2027-03",
-      "price": 909.4000244140625
+      "price": 891.0
     },
     {
       "expiry": "2027-06",
-      "price": 917.7000122070312
+      "price": 902.5
     },
     {
       "expiry": "2027-09",
-      "price": 926.2999877929688
+      "price": 896.7999877929688
     },
     {
       "expiry": "2027-12",
-      "price": 937.2000122070312
+      "price": 906.9000244140625
     },
     {
       "expiry": "2028-03",
-      "price": 950.5999755859375
+      "price": 919.4000244140625
     },
     {
       "expiry": "2028-06",
-      "price": 965.4000244140625
+      "price": 933.0999755859375
     }
   ],
-  "m1_price": 898.7999877929688,
-  "m2_price": 909.4000244140625,
-  "m3_price": 917.7000122070312,
-  "m6_price": 950.5999755859375,
-  "spread_m1m3": 2.1028,
-  "spread_m1m6": 5.7632,
-  "curve_slope_proxy": 0.9942,
+  "m1_price": 870.2999877929688,
+  "m2_price": 891.0,
+  "m3_price": 902.5,
+  "m6_price": 919.4000244140625,
+  "spread_m1m3": 3.6999,
+  "spread_m1m6": 5.6417,
+  "curve_slope_proxy": 0.9545,
   "signal": "CONTANGO",
   "source": "yfinance futures"
 }
