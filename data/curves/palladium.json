@@ -9,19 +9,19 @@
     },
     {
       "expiry": "2027-03",
-      "price": 885.0
+      "price": 878.0
     },
     {
       "expiry": "2027-06",
-      "price": 890.5
+      "price": 882.0
     },
     {
       "expiry": "2027-09",
-      "price": 913.0
+      "price": 880.5
     },
     {
       "expiry": "2027-12",
-      "price": 923.0
+      "price": 887.5
     },
     {
       "expiry": "2028-03",
@@ -33,12 +33,12 @@
     }
   ],
   "m1_price": 886.5999755859375,
-  "m2_price": 885.0,
-  "m3_price": 890.5,
+  "m2_price": 878.0,
+  "m3_price": 882.0,
   "m6_price": 935.2999877929688,
-  "spread_m1m3": 0.4399,
+  "spread_m1m3": -0.5188,
   "spread_m1m6": 5.4929,
-  "curve_slope_proxy": 0.9731,
-  "signal": "CONTANGO",
+  "curve_slope_proxy": 0.8076,
+  "signal": "BACKWARDATION",
   "source": "yfinance futures"
 }

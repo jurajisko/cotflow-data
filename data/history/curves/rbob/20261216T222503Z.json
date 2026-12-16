@@ -1,0 +1,44 @@
+{
+  "contract": "rbob",
+  "name": "RBOB Gasoline",
+  "date": "2026-12-16",
+  "curve_months": [
+    {
+      "expiry": "2027-01",
+      "price": 2.41759991645813
+    },
+    {
+      "expiry": "2027-02",
+      "price": 2.414400100708008
+    },
+    {
+      "expiry": "2027-03",
+      "price": 2.426100015640259
+    },
+    {
+      "expiry": "2027-04",
+      "price": 2.6250998973846436
+    },
+    {
+      "expiry": "2027-05",
+      "price": 2.6149001121520996
+    },
+    {
+      "expiry": "2027-06",
+      "price": 2.5855000019073486
+    },
+    {
+      "expiry": "2027-07",
+      "price": 2.538800001144409
+    }
+  ],
+  "m1_price": 2.41759991645813,
+  "m2_price": 2.414400100708008,
+  "m3_price": 2.426100015640259,
+  "m6_price": 2.5855000019073486,
+  "spread_m1m3": 0.3516,
+  "spread_m1m6": 6.9449,
+  "curve_slope_proxy": 0.7202,
+  "signal": "CONTANGO",
+  "source": "yfinance futures"
+}
