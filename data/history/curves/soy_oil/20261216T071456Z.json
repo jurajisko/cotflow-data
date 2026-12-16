@@ -1,0 +1,48 @@
+{
+  "contract": "soy_oil",
+  "name": "Soybean Oil",
+  "date": "2026-12-16",
+  "curve_months": [
+    {
+      "expiry": "2026-12",
+      "price": 55.4900016784668
+    },
+    {
+      "expiry": "2027-01",
+      "price": 54.7599983215332
+    },
+    {
+      "expiry": "2027-03",
+      "price": 55.40999984741211
+    },
+    {
+      "expiry": "2027-05",
+      "price": 55.959999084472656
+    },
+    {
+      "expiry": "2027-07",
+      "price": 56.31999969482422
+    },
+    {
+      "expiry": "2027-08",
+      "price": 56.20000076293945
+    },
+    {
+      "expiry": "2027-09",
+      "price": 56.040000915527344
+    },
+    {
+      "expiry": "2027-10",
+      "price": 55.84000015258789
+    }
+  ],
+  "m1_price": 55.4900016784668,
+  "m2_price": 54.7599983215332,
+  "m3_price": 55.40999984741211,
+  "m6_price": 56.20000076293945,
+  "spread_m1m3": -0.1442,
+  "spread_m1m6": 1.2795,
+  "curve_slope_proxy": 0.661,
+  "signal": "BACKWARDATION",
+  "source": "yfinance futures"
+}

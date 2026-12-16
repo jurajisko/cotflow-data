@@ -1,0 +1,48 @@
+{
+  "contract": "corn",
+  "name": "Corn",
+  "date": "2026-12-16",
+  "curve_months": [
+    {
+      "expiry": "2026-12",
+      "price": 425.25
+    },
+    {
+      "expiry": "2027-03",
+      "price": 442.5
+    },
+    {
+      "expiry": "2027-05",
+      "price": 451.5
+    },
+    {
+      "expiry": "2027-07",
+      "price": 458.5
+    },
+    {
+      "expiry": "2027-09",
+      "price": 458.5
+    },
+    {
+      "expiry": "2027-12",
+      "price": 473.0
+    },
+    {
+      "expiry": "2028-03",
+      "price": 486.0
+    },
+    {
+      "expiry": "2028-05",
+      "price": 493.75
+    }
+  ],
+  "m1_price": 425.25,
+  "m2_price": 442.5,
+  "m3_price": 451.5,
+  "m6_price": 473.0,
+  "spread_m1m3": 6.1728,
+  "spread_m1m6": 11.2287,
+  "curve_slope_proxy": 0.984,
+  "signal": "CONTANGO",
+  "source": "yfinance futures"
+}

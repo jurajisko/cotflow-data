@@ -1,0 +1,48 @@
+{
+  "contract": "lean_hogs",
+  "name": "Lean Hogs",
+  "date": "2026-12-16",
+  "curve_months": [
+    {
+      "expiry": "2026-12",
+      "price": 55.599998474121094
+    },
+    {
+      "expiry": "2027-02",
+      "price": 59.70000076293945
+    },
+    {
+      "expiry": "2027-04",
+      "price": 69.5
+    },
+    {
+      "expiry": "2027-05",
+      "price": 77.25
+    },
+    {
+      "expiry": "2027-06",
+      "price": 86.32499694824219
+    },
+    {
+      "expiry": "2027-07",
+      "price": 89.0999984741211
+    },
+    {
+      "expiry": "2027-08",
+      "price": 89.5
+    },
+    {
+      "expiry": "2027-10",
+      "price": 77.5250015258789
+    }
+  ],
+  "m1_price": 55.599998474121094,
+  "m2_price": 59.70000076293945,
+  "m3_price": 69.5,
+  "m6_price": 89.0999984741211,
+  "spread_m1m3": 25.0,
+  "spread_m1m6": 60.2518,
+  "curve_slope_proxy": 0.8294,
+  "signal": "CONTANGO",
+  "source": "yfinance futures"
+}
