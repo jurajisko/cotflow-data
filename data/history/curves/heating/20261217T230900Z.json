@@ -1,0 +1,44 @@
+{
+  "contract": "heating",
+  "name": "Heating Oil",
+  "date": "2026-12-17",
+  "curve_months": [
+    {
+      "expiry": "2027-01",
+      "price": 3.348299980163574
+    },
+    {
+      "expiry": "2027-02",
+      "price": 3.348400115966797
+    },
+    {
+      "expiry": "2027-03",
+      "price": 3.3229000568389893
+    },
+    {
+      "expiry": "2027-04",
+      "price": 3.2618000507354736
+    },
+    {
+      "expiry": "2027-05",
+      "price": 3.202699899673462
+    },
+    {
+      "expiry": "2027-06",
+      "price": 3.146699905395508
+    },
+    {
+      "expiry": "2027-07",
+      "price": 3.104599952697754
+    }
+  ],
+  "m1_price": 3.348299980163574,
+  "m2_price": 3.348400115966797,
+  "m3_price": 3.3229000568389893,
+  "m6_price": 3.146699905395508,
+  "spread_m1m3": -0.7586,
+  "spread_m1m6": -6.021,
+  "curve_slope_proxy": -0.9777,
+  "signal": "BACKWARDATION",
+  "source": "yfinance futures"
+}

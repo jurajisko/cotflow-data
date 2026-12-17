@@ -1,0 +1,44 @@
+{
+  "contract": "crude_oil",
+  "name": "Crude Oil WTI",
+  "date": "2026-12-17",
+  "curve_months": [
+    {
+      "expiry": "2027-01",
+      "price": 81.16999816894531
+    },
+    {
+      "expiry": "2027-02",
+      "price": 80.63999938964844
+    },
+    {
+      "expiry": "2027-03",
+      "price": 79.87000274658203
+    },
+    {
+      "expiry": "2027-04",
+      "price": 78.91000366210938
+    },
+    {
+      "expiry": "2027-05",
+      "price": 77.87000274658203
+    },
+    {
+      "expiry": "2027-06",
+      "price": 76.79000091552734
+    },
+    {
+      "expiry": "2027-07",
+      "price": 75.66000366210938
+    }
+  ],
+  "m1_price": 81.16999816894531,
+  "m2_price": 80.63999938964844,
+  "m3_price": 79.87000274658203,
+  "m6_price": 76.79000091552734,
+  "spread_m1m3": -1.6016,
+  "spread_m1m6": -5.3961,
+  "curve_slope_proxy": -0.9943,
+  "signal": "BACKWARDATION",
+  "source": "yfinance futures"
+}
