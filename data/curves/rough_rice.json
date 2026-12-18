@@ -1,36 +1,36 @@
 {
   "contract": "rough_rice",
   "name": "Rough Rice",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "curve_months": [
     {
       "expiry": "2027-01",
-      "price": 18.7450008392334
+      "price": 19.299999237060547
     },
     {
       "expiry": "2027-03",
-      "price": 19.25
+      "price": 19.78499984741211
     },
     {
       "expiry": "2027-05",
-      "price": 19.5
+      "price": 20.049999237060547
     },
     {
       "expiry": "2027-07",
-      "price": 19.395000457763672
+      "price": 19.760000228881836
     },
     {
       "expiry": "2027-09",
-      "price": 16.565000534057617
+      "price": 16.700000762939453
     }
   ],
-  "m1_price": 18.7450008392334,
-  "m2_price": 19.25,
-  "m3_price": 19.5,
+  "m1_price": 19.299999237060547,
+  "m2_price": 19.78499984741211,
+  "m3_price": 20.049999237060547,
   "m6_price": null,
-  "spread_m1m3": 4.0277,
+  "spread_m1m3": 3.886,
   "spread_m1m6": null,
-  "curve_slope_proxy": -0.5448,
+  "curve_slope_proxy": -0.5991,
   "signal": "CONTANGO",
   "source": "yfinance futures"
 }

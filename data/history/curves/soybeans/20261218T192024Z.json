@@ -1,0 +1,48 @@
+{
+  "contract": "soybeans",
+  "name": "Soybeans",
+  "date": "2026-12-18",
+  "curve_months": [
+    {
+      "expiry": "2027-01",
+      "price": 1271.25
+    },
+    {
+      "expiry": "2027-03",
+      "price": 1268.75
+    },
+    {
+      "expiry": "2027-05",
+      "price": 1274.25
+    },
+    {
+      "expiry": "2027-07",
+      "price": 1278.5
+    },
+    {
+      "expiry": "2027-08",
+      "price": 1257.5
+    },
+    {
+      "expiry": "2027-09",
+      "price": 1221.75
+    },
+    {
+      "expiry": "2027-11",
+      "price": 1218.75
+    },
+    {
+      "expiry": "2028-01",
+      "price": 1229.25
+    }
+  ],
+  "m1_price": 1271.25,
+  "m2_price": 1268.75,
+  "m3_price": 1274.25,
+  "m6_price": 1221.75,
+  "spread_m1m3": 0.236,
+  "spread_m1m6": -3.8938,
+  "curve_slope_proxy": -0.8389,
+  "signal": "CONTANGO",
+  "source": "yfinance futures"
+}
