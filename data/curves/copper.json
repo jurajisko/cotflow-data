@@ -1,7 +1,7 @@
 {
   "contract": "copper",
   "name": "Copper",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "curve_months": [
     {
       "expiry": "2026-12",
@@ -9,11 +9,11 @@
     },
     {
       "expiry": "2027-03",
-      "price": 5.4704999923706055
+      "price": 5.486499786376953
     },
     {
       "expiry": "2027-05",
-      "price": 5.520500183105469
+      "price": 5.544000148773193
     },
     {
       "expiry": "2027-07",
@@ -37,12 +37,12 @@
     }
   ],
   "m1_price": 5.4045000076293945,
-  "m2_price": 5.4704999923706055,
-  "m3_price": 5.520500183105469,
+  "m2_price": 5.486499786376953,
+  "m3_price": 5.544000148773193,
   "m6_price": 5.698500156402588,
-  "spread_m1m3": 2.1464,
+  "spread_m1m3": 2.5812,
   "spread_m1m6": 5.4399,
-  "curve_slope_proxy": 0.9914,
+  "curve_slope_proxy": 0.9892,
   "signal": "CONTANGO",
   "source": "yfinance futures"
 }

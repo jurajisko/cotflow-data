@@ -1,7 +1,7 @@
 {
   "contract": "gold",
   "name": "Gold",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "curve_months": [
     {
       "expiry": "2026-12",
@@ -9,15 +9,15 @@
     },
     {
       "expiry": "2027-02",
-      "price": 3609.10009765625
+      "price": 3616.89990234375
     },
     {
       "expiry": "2027-04",
-      "price": 3636.10009765625
+      "price": 3644.300048828125
     },
     {
       "expiry": "2027-06",
-      "price": 3670.89990234375
+      "price": 3676.300048828125
     },
     {
       "expiry": "2027-08",
@@ -37,12 +37,12 @@
     }
   ],
   "m1_price": 3579.800048828125,
-  "m2_price": 3609.10009765625,
-  "m3_price": 3636.10009765625,
+  "m2_price": 3616.89990234375,
+  "m3_price": 3644.300048828125,
   "m6_price": 3731.199951171875,
-  "spread_m1m3": 1.5727,
+  "spread_m1m3": 1.8018,
   "spread_m1m6": 4.2293,
-  "curve_slope_proxy": 0.9942,
+  "curve_slope_proxy": 0.9937,
   "signal": "CONTANGO",
   "source": "yfinance futures"
 }
