@@ -1,0 +1,48 @@
+{
+  "contract": "silver",
+  "name": "Silver",
+  "date": "2026-12-24",
+  "curve_months": [
+    {
+      "expiry": "2026-12",
+      "price": 40.7599983215332
+    },
+    {
+      "expiry": "2027-03",
+      "price": 42.099998474121094
+    },
+    {
+      "expiry": "2027-05",
+      "price": 42.505001068115234
+    },
+    {
+      "expiry": "2027-07",
+      "price": 42.95000076293945
+    },
+    {
+      "expiry": "2027-09",
+      "price": 43.0
+    },
+    {
+      "expiry": "2027-12",
+      "price": 44.02000045776367
+    },
+    {
+      "expiry": "2028-03",
+      "price": 43.75
+    },
+    {
+      "expiry": "2028-05",
+      "price": 43.88399887084961
+    }
+  ],
+  "m1_price": 40.7599983215332,
+  "m2_price": 42.099998474121094,
+  "m3_price": 42.505001068115234,
+  "m6_price": 44.02000045776367,
+  "spread_m1m3": 4.2812,
+  "spread_m1m6": 7.998,
+  "curve_slope_proxy": 0.9281,
+  "signal": "CONTANGO",
+  "source": "yfinance futures"
+}
