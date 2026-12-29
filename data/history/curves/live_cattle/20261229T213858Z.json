@@ -1,0 +1,48 @@
+{
+  "contract": "live_cattle",
+  "name": "Live Cattle",
+  "date": "2026-12-29",
+  "curve_months": [
+    {
+      "expiry": "2026-12",
+      "price": 222.8249969482422
+    },
+    {
+      "expiry": "2027-02",
+      "price": 226.27499389648438
+    },
+    {
+      "expiry": "2027-04",
+      "price": 229.125
+    },
+    {
+      "expiry": "2027-06",
+      "price": 223.8000030517578
+    },
+    {
+      "expiry": "2027-08",
+      "price": 218.5
+    },
+    {
+      "expiry": "2027-10",
+      "price": 215.1750030517578
+    },
+    {
+      "expiry": "2027-12",
+      "price": 215.47500610351562
+    },
+    {
+      "expiry": "2028-02",
+      "price": 216.0
+    }
+  ],
+  "m1_price": 222.8249969482422,
+  "m2_price": 226.27499389648438,
+  "m3_price": 229.125,
+  "m6_price": 215.1750030517578,
+  "spread_m1m3": 2.8273,
+  "spread_m1m6": -3.4332,
+  "curve_slope_proxy": -0.8112,
+  "signal": "CONTANGO",
+  "source": "yfinance futures"
+}
